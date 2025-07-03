@@ -13065,14 +13065,9 @@ W = angled&lt;p&gt;
 <label x="213.36" y="137.16" size="1.27" layer="95" ratio="10" rot="R180" xref="yes"/>
 </segment>
 <segment>
-<wire x1="30.48" y1="109.22" x2="17.78" y2="109.22" width="0.1524" layer="91"/>
-<label x="17.78" y="109.22" size="1.27" layer="95" ratio="10" rot="R180" xref="yes"/>
-<pinref part="IC5" gate="A" pin="!MS"/>
-</segment>
-<segment>
-<wire x1="30.48" y1="177.8" x2="17.78" y2="177.8" width="0.1524" layer="91"/>
-<label x="17.78" y="177.8" size="1.27" layer="95" ratio="10" rot="R180" xref="yes"/>
-<pinref part="PL1" gate="A" pin="!MS"/>
+<pinref part="PL1" gate="A" pin="!FS"/>
+<wire x1="60.96" y1="147.32" x2="73.66" y2="147.32" width="0.1524" layer="91"/>
+<label x="73.66" y="147.32" size="1.27" layer="95" ratio="10" xref="yes"/>
 </segment>
 </net>
 <net name="!HS" class="0">
@@ -14001,14 +13996,15 @@ W = angled&lt;p&gt;
 <segment>
 <pinref part="IC3" gate="C" pin="I0"/>
 <wire x1="177.8" y1="177.8" x2="175.26" y2="177.8" width="0.1524" layer="91"/>
-<label x="175.26" y="170.18" size="1.27" layer="95" ratio="10" rot="R270" xref="yes"/>
+<label x="185.42" y="162.56" size="1.27" layer="95" ratio="10" xref="yes"/>
 <pinref part="IC3" gate="C" pin="I1"/>
 <wire x1="175.26" y1="177.8" x2="172.72" y2="177.8" width="0.1524" layer="91"/>
 <wire x1="177.8" y1="172.72" x2="175.26" y2="172.72" width="0.1524" layer="91"/>
 <wire x1="175.26" y1="177.8" x2="175.26" y2="172.72" width="0.1524" layer="91"/>
 <junction x="175.26" y="177.8"/>
 <pinref part="IC3" gate="B" pin="O"/>
-<wire x1="175.26" y1="170.18" x2="175.26" y2="172.72" width="0.1524" layer="91"/>
+<wire x1="185.42" y1="162.56" x2="175.26" y2="162.56" width="0.1524" layer="91"/>
+<wire x1="175.26" y1="162.56" x2="175.26" y2="172.72" width="0.1524" layer="91"/>
 <junction x="175.26" y="172.72"/>
 </segment>
 <segment>
@@ -14135,6 +14131,18 @@ W = angled&lt;p&gt;
 <pinref part="IC6" gate="A" pin="G"/>
 <pinref part="IC3" gate="C" pin="O"/>
 <wire x1="226.06" y1="175.26" x2="203.2" y2="175.26" width="0.1524" layer="91"/>
+</segment>
+</net>
+<net name="!MS" class="0">
+<segment>
+<wire x1="30.48" y1="109.22" x2="17.78" y2="109.22" width="0.1524" layer="91"/>
+<label x="17.78" y="109.22" size="1.27" layer="95" ratio="10" rot="R180" xref="yes"/>
+<pinref part="IC5" gate="A" pin="!MS"/>
+</segment>
+<segment>
+<wire x1="30.48" y1="177.8" x2="17.78" y2="177.8" width="0.1524" layer="91"/>
+<label x="17.78" y="177.8" size="1.27" layer="95" ratio="10" rot="R180" xref="yes"/>
+<pinref part="PL1" gate="A" pin="!MS"/>
 </segment>
 </net>
 </nets>
